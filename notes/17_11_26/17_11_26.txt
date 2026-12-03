@@ -1,0 +1,4 @@
+# Desenvolvimento de teste
+
+Primeiramente, antes de criar este projeto, eu comecei criando um jogo de teste em um repositório meu chamado "TesteGameMaker".
+Para iniciar esse desenvolvimento ja comecei "levemente" de cabeça, pois instalei o software e ja fui criar um projeto e ir me virando. Entretanto, ao iniciar, vi que o programa ja possuia templates de jogos que ja quebrariam um grande galho para mim fornecendo placeholders que eu utilizaria em meus jogos.

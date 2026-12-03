@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"17_11_26",
+  "name":"17_11_26",
+  "parent":{
+    "name":"Devlogs",
+    "path":"folders/Devlogs.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

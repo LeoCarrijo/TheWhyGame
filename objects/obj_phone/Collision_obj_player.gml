@@ -5,5 +5,5 @@ if (notification == noone) {
 }
 
 notification.message = "Celular coletado";
-obj_controller.items[2] = true;
+obj_game_controller.items[2] = true;
 instance_destroy();

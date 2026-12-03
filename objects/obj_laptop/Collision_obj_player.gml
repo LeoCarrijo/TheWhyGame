@@ -5,5 +5,5 @@ if (notification == noone) {
 }
 
 notification.message = "Notebook coletado";
-obj_controller.items[1] = true;
+obj_game_controller.items[1] = true;
 instance_destroy();

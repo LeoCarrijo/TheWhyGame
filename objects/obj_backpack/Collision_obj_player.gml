@@ -5,5 +5,5 @@ if (notification == noone) {
 }
 
 notification.message = "Mochila coletada";
-obj_controller.items[0] = true;
+obj_game_controllers.items[0] = true;
 instance_destroy();
